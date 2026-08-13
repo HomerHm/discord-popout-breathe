@@ -1,0 +1,11 @@
+/* Discord popout call window — stop wasting vertical space on padding.
+   https://github.com/HomerHm/discord-popout-breathe */
+
+[class*="videoGrid_"] {
+  height: calc(100% + 128px) !important;
+  align-self: flex-start !important;
+}
+
+[class*="listItems_"] {
+  transform: translateY(-64px) !important;
+}
